@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nix Darwin GC Doctor"
+  short_description: "Diagnose and safely unblock nix-darwin garbage collection."
+  default_prompt: "Use $nix-darwin-gc-doctor to diagnose why the Nix store on this Mac is large or garbage collection is failing."
