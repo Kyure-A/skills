@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conventional Commits"
+  short_description: "Always write English Conventional Commit messages."
+  default_prompt: "Use $conventional-commits to create an English Conventional Commit message for the current changes."
